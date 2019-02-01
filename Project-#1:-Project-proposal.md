@@ -3,6 +3,7 @@
 An online multiplayer implementation of the popular *Shadow Hunters* board game.
 
 ## Problem description
+*Shadow Hunters* is a board game that is frequently played by our group of friends.  The game itself is deduction-based requiring players to piece together the identities of other players in order to achieve various win conditions.  Due to the nature of a board game, players must be present in one location to play the game.  We hope to solve this problem by enabling anyone, anywhere to play this fun game!
 
 ## Motivation
 *Shadow Hunters* is a really fun game! It’s exciting to be able to open up more opportunities for people to play it.  The game forces players to piece together information based on limited information.  In real life, this major aspect of the game can be compromised by players advertently or inadvertently making verbal or nonverbal signals.  Porting this board game to the internet also gives us the ability to solve this gameplay issue.
